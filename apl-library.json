@@ -2,7 +2,7 @@
   "name": "satcfdi",
   "package": "satcfdi",
   "version": "1.0.0",
-  "title": "مكتبة satcfdi — مكتبة satcfdi للغة APL للغة APL",
+  "title": "مكتبة satcfdi للغة APL",
   "description": "مكتبة satcfdi للغة APL. كلمات عربية للغة APL تلف حزمة satcfdi.",
   "entry": "satcfdi_funcs.py",
   "license": "PSF-2.0",
